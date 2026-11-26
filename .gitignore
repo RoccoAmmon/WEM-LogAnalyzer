@@ -1,0 +1,18 @@
+# Copilot / Agent Kontext
+PROGRESS.md
+.NOTES.local.md
+NOTES.md
+
+# Logs (Citrix WEM Agent-Logs enthalten Benutzer-, Host- und Netzwerkdaten)
+*.log
+
+# Temp
+*.tmp
+*.bak
+
+# Exporte
+WEM-Bericht.html
+WEM-Eintraege.csv
+
+# VS Code (optional)
+.vscode/
