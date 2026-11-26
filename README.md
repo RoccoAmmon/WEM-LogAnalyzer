@@ -6,6 +6,10 @@
 [![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen.svg)](CHANGELOG.md)
 [![Releases](https://img.shields.io/github/v/release/RoccoAmmon/WEM-LogAnalyzer)](https://github.com/RoccoAmmon/WEM-LogAnalyzer/releases)
 
+<p align="center">
+  <a href="https://www.buymeacoffee.com/roccoammon"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=roccoammon&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
+</p>
+
 > 🇩🇪 [Deutsch](#-deutsch) | 🇬🇧 [English](#-english)
 
 > PowerShell-GUI zur Auswertung von Citrix WEM Agent-Logs: Zeigt pro WEM-Funktion, welche Aktionen angewendet oder ausgeschlossen werden, und wo Fehler und Warnungen auftreten. Mit Suche, Detailansicht, Vergleich zweier Logs und HTML-/CSV-Export.
